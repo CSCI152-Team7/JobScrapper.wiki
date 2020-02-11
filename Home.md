@@ -2,8 +2,8 @@ Welcome to the JobScrapper wiki!
 # Table of Contents
 ---
 ### [Introduction](#Introduction)
-### [Team Members](#Team Members)
-### [Specific Requirements](#Specific Requirements)
+### [Team Members](#Team-Members)
+### [Specific Requirements](#Specific-Requirements)
 ### [Wireframe](#Wireframe)
 ---
 #### 1. Introduction
