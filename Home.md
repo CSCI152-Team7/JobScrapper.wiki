@@ -24,7 +24,7 @@ Welcome to the JobScrapper wiki!
 #### 3. Specific Requirements
 * This section contains all of the functional and quality requirements of the system. It gives a detailed description of the system and all its features.
 
-3.1 Functional Requirements
+#### 3.1 Functional Requirements
 
 **ID: FR1**  
 TITLE: Access website through web browser  
