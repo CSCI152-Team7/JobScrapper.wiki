@@ -1,12 +1,12 @@
 Welcome to the JobScrapper wiki!
 # Table of Contents
 ---
-### [Introduction](#Introduction)
-### [Team Members](#Team-Members)
-### [Specific Requirements](#Specific-Requirements)
-### [Wireframe](#Wireframe)
+### [Introduction](#intro)
+### [Team Members](#teamMembers)
+### [Specific Requirements](#sReq)
+### [Wireframe](#wireframe)
 ---
-#### 1. Introduction
+#### <a name="intro"></a> 1. Introduction
 * The section is to state the purpose of what this document will have to offer, in terms of speculations, abbreviations, and definitions.
 
 #### 1.1. Purpose 
@@ -15,13 +15,13 @@ Welcome to the JobScrapper wiki!
 #### 1.2. Scope
 * The JobScrapper (name pending) is a website intended to make the job-hunting process less tedious through the use of machine learning, text summarization, and web scraping. The site will be free to use and with these tools, we will implementing features to streamline the job hunting experience. 
 ---
-#### 2. Team Members
+#### <a name="teamMembers"></a> 2. Team Members
 * Aizaz Ahmad
 * Salvador Chavarin
 * Andy Chuemeng Moua
 * Fausto G. Preciado
 ---
-#### 3. Specific Requirements
+#### <a name="sReq"></a> 3. Specific Requirements
 * This section contains all of the functional and quality requirements of the system. It gives a detailed description of the system and all its features.
 
 #### 3.1 Functional Requirements
@@ -50,6 +50,6 @@ DEP: FR1
 3.2 Nonfunctional requirements
 
 ---
-#### WireFrame
+#### <a name="wireframe"></a> WireFrame
 coming soon...
 ---
