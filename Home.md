@@ -4,7 +4,7 @@ Welcome to the JobScrapper wiki!
 ### [Introduction](#intro)
 ### [Team Members](#teamMembers)
 ### [Specific Requirements](#sReq)
-### [Wireframe](#wireframe)
+### [Wireframe](#wf)
 ---
 #### <a name="intro"></a> 1. Introduction
 * The section is to state the purpose of what this document will have to offer, in terms of speculations, abbreviations, and definitions.
@@ -31,25 +31,22 @@ TITLE: Access website through web browser
 DESC: User should be able to open web application on any web browser by using entering the name of the website into the url  
 DEP: NONE
 
-3.2.1.2 Functional requirement 1.2
-
-ID: FR2
-TITLE: Use the search bar to find a job
-DESC: User will use the search bar to find a job that may interest them.
-DEP: Being able to have access to the website.
-
-3.2.1.3 Functional requirement 1.3
-ID: FR3
-TITLE: Being able to filter search
+**ID: FR2**  
+TITLE: Use the search bar to find a job  
+DESC: User will use the search bar to find a job that may interest them.  
+DEP: FR1   
+ 
+**ID: FR3**  
+TITLE: Being able to filter search  
 DESC: Given that a user has downloaded the mobile application, then the user should be able to register
 through the mobile application. The user must provide user-name, password and e-mail address. The user
-can choose to provide a regularly used phone number.
-RAT: In order for a user to register on the mobile application.
-DEP: FR1
+can choose to provide a regularly used phone number.  
+RAT: In order for a user to register on the mobile application.  
+DEP: FR1  
 
-3.2 Nonfunctional requirements
+#### 3.2 Nonfunctional requirements
 
 ---
-#### <a name="wireframe"></a> WireFrame
+#### <a name="wf"></a> WireFrame
 coming soon...
 ---
