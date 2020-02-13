@@ -14,6 +14,7 @@ Welcome to the JobScrapper wiki!
 
 #### 1.2. Scope
 * The JobScrapper (name pending) is a website intended to make the job-hunting process less tedious through the use of machine learning, text summarization, and web scraping. The site will be free to use and with these tools, we will implementing features to streamline the job hunting experience. 
+* Furthermore, the job search will not require the user to create an account to access the jobs available, making the process as simple as possible. The website will fetch the job results from the major employment related search engines available. 
 ---
 #### <a name="teamMembers"></a> 2. Team Members
 * Aizaz Ahmad
