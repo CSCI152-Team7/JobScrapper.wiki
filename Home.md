@@ -51,6 +51,35 @@ DEP: FR1
 
 #### 3.2 Nonfunctional requirements
 
+
+
+
+
+
+
+
+
+
+
+
+
+3.5.3 Security
+ID: QR12
+TAG: Security
+GIST: Security of the communication between the user and server.
+SCALE: The website would give access to any user.  Maybe log-in of the user in the future.
+METER: Attempts to get user-name and password through obtained messages on 1000 log-in session
+during testing.
+MUST: The user would have secure access to the website.
+
+3.5.4 Maintainability
+ID: QR19
+TITLE: JobScrapper extendibility
+DESC: The JobScrapper website is easy to extend. The code should be written in a way that it favors
+implementation of new functions.
+RAT: In order for future functions to be implemented easily to the application.
+DEP: none
+
 ---
 #### <a name="wf"></a> WireFrame
 ![Image](https://cdn.discordapp.com/attachments/674412161233322012/677675690136567819/Home_Page_Basic_Wireframe_2.png)
