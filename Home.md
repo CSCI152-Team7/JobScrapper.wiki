@@ -54,4 +54,5 @@ DEP: FR1
 ---
 #### <a name="wf"></a> WireFrame
 ![Image](https://cdn.discordapp.com/attachments/674412161233322012/677675690136567819/Home_Page_Basic_Wireframe_2.png)
+(https://cdn.discordapp.com/attachments/674412161233322012/677675690136567819/Home_Page_Basic_Wireframe_2.png)
 ---
