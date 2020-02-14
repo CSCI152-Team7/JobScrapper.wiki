@@ -52,6 +52,25 @@ DEP: FR1
 #### 3.2 Nonfunctional requirements
 
 
+**3.3 Performance requirements**  
+
+
+The requirements in this section provide a detailed specification of the user interaction with the software and measurements placed on the system performance.   
+3.3.1 Search Feature  
+**ID: QR1**  
+TITLE: Search feature   
+DESC: The search feature should be clearly visible and easily usable  
+RAT: In order to for a user to find the search feature easily.   
+DEP: none  
+3.3.2 Usage of the results  
+
+**ID: QR2**   
+TITLE: Usage of the result in the list view   
+DESC: The result displayed will be easy to read and visible to the user. Clicking will reveal more information and take one click.   
+RAT: In order to for a user to use  and view the list view easily.   
+DEP: none  
+
+
 
 
 
