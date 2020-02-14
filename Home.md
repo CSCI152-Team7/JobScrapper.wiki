@@ -21,6 +21,10 @@ Welcome to the JobScrapper wiki!
 * Salvador Chavarin
 * Andy Chuemeng Moua
 * Fausto G. Preciado
+
+**2.1 Product perspective**
+
+* The system will consist of multiple parts, and those are: website, server, and backend. The website will display the information the user has requested. The backend will take the user’s search input and use that to display the results available. The server will communicate with both the front and backend to be able to take input and display information relevant to the search. 
 ---
 #### <a name="sReq"></a> 3. Specific Requirements
 * This section contains all of the functional and quality requirements of the system. It gives a detailed description of the system and all its features.
