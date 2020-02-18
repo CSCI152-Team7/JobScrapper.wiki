@@ -51,53 +51,25 @@ DEP: FR1
 
 #### 3.2 Nonfunctional requirements
 
-
-**3.3 Performance requirements**  
-
-
-The requirements in this section provide a detailed specification of the user interaction with the software and measurements placed on the system performance.   
-3.3.1 Search Feature  
-**ID: QR1**  
-TITLE: Search feature   
-DESC: The search feature should be clearly visible and easily usable  
-RAT: In order to for a user to find the search feature easily.   
-DEP: none  
-3.3.2 Usage of the results  
-
-**ID: QR2**   
-TITLE: Usage of the result in the list view   
-DESC: The result displayed will be easy to read and visible to the user. Clicking will reveal more information and take one click.   
-RAT: In order to for a user to use  and view the list view easily.   
-DEP: none  
-
-
-
-
-
-
-
-
-
-
-
-
-
-3.5.3 Security
-ID: QR12
-TAG: Security
-GIST: Security of the communication between the user and server.
-SCALE: The website would give access to any user.  Maybe log-in of the user in the future.
+**ID: NFR1**  
+TITLE: Security of the communication between the user and server.  
+SCALE: The website would give access to any user.  Maybe log-in of the user in the future.  
 METER: Attempts to get user-name and password through obtained messages on 1000 log-in session
-during testing.
-MUST: The user would have secure access to the website.
+during testing.  
+MUST: The user would have secure access to the website.  
 
-3.5.4 Maintainability
-ID: QR19
-TITLE: JobScrapper extendibility
+**ID: NFR2**  
+TITLE: JobScrapper extendibility  
 DESC: The JobScrapper website is easy to extend. The code should be written in a way that it favors
-implementation of new functions.
-RAT: In order for future functions to be implemented easily to the application.
-DEP: none
+implementation of new functions.  
+RAT: In order for future functions to be implemented easily to the application.  
+DEP: none  
+
+**ID: NFR3**  
+TITLE: JobScrapper efficiency  
+DESC: Website will load/transition between actions in less than 1 second.   
+RAT: In order for future functions to be implemented easily to the application.  
+DEP: none  
 
 ---
 #### <a name="wf"></a> WireFrame
