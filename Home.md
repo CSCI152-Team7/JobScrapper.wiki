@@ -13,7 +13,8 @@ Welcome to the JobScrapper wiki!
 * The idea behind JobScrapper(name pending) web app is to streamline the job hunting experience. Currently there are many sites dedicated to finding jobs.However, these sites only post information they receive from potential employers. There is no standardized format for employers follow, and that often times leads to job posting with unclear and unnecessary information. Through the use of machine learning, text summarization, and web scraping, our web app will make the job-hunting process less tedious by creating a standardized format with information relevant to a potential job-hunters.
 
 #### 1.2. Process
-* We will require a user to input information relating to what they wish to search for. They'll need to enter a job title and a location. location will be either zip-code or by city name and state.
+* We will require a user to input information relating to what they wish to search for. They'll need to enter a job title and a location. location will be either zip-code or by city name and state. With this data, well search through our database of job applications and display through the web app matching titles and locations.
+
 ---
 #### <a name="teamMembers"></a> 2. Team Members
 * Aizaz Ahmad
@@ -26,8 +27,7 @@ Welcome to the JobScrapper wiki!
 * The system will consist of multiple parts, and those are: website, server, and backend. The website will display the information the user has requested. The backend will take the user’s search input and use that to display the results available. The server will communicate with both the front and backend to be able to take input and display information relevant to the search. 
 ---
 #### <a name="sReq"></a> 3. Specific Requirements
-* This section contains all of the functional and quality requirements of the system. It gives a detailed description of the system and all its features.
-
+* This section contains all of the functional and quality requirements of the system. It gives a detailed description of the system and all its features. 
 #### 3.1 Functional Requirements
 
 **ID: FR1**  
