@@ -36,17 +36,30 @@ DESC: User should be able to open web application on any web browser by using en
 DEP: Having internet connection to access the website.
 
 **ID: FR2**  
-TITLE: Use the search bar to find a job.  
-DESC: User will use the search bar to find a job that may interest them.  
+TITLE: Search  
+DESC: User will be able to input a job title to search for.  
 DEP: FR1
  
 **ID: FR3**  
-TITLE: Being able to filter search.  
-DESC: Given that a user has downloaded the mobile application, then the user should be able to register
-through the mobile application. The user must provide user-name, password and e-mail address. The user
-can choose to provide a regularly used phone number.  
-RAT: In order for a user to register on the mobile application.  
+TITLE: Enter location.  
+DESC: User will be able to specify a location to search by entering either a zip-code or city,state into location box.  
 DEP: FR1  
+
+**ID: FR4**  
+TITLE: Experience filter  
+DESC: User will be able to filter search result according to experience requirements.  
+DEP: Having internet connection to access the website.
+
+**ID: FR5**  
+TITLE: Salary filter 
+DESC: User will be able to filter search result according to salary range.  
+DEP: FR1
+ 
+**ID: FR6**  
+TITLE: Distance filter.  
+DESC: User will be able to filter search result according to distance from initial locaiton.  
+DEP: FR1  
+
 
 #### 3.2 Nonfunctional requirements
 
