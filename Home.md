@@ -5,16 +5,15 @@ Welcome to the JobScrapper wiki!
 ### [Team Members](#teamMembers)
 ### [Specific Requirements](#sReq)
 ### [Wireframe](#wf)
+### [Tools](#tl)
 ---
 #### <a name="intro"></a> 1. Introduction
-* The section is to state the purpose of what this document will have to offer, in terms of speculations, abbreviations, and definitions.
 
 #### 1.1. Purpose 
-* The purpose of this document is to give a complete detailed description of the requirements of the website as a whole. The team will give a brief, simple, but detailed messages about the website they will implement. 
+* The idea behind JobScrapper(name pending) web app is to streamline the job hunting experience. Currently there are many sites dedicated to finding jobs.However, these sites only post information they receive from potential employers. There is no standardized format for employers follow, and that often times leads to job posting with unclear and unnecessary information. Through the use of machine learning, text summarization, and web scraping, our web app will make the job-hunting process less tedious by creating a standardized format with information relevant to a potential job-hunters.
 
-#### 1.2. Scope
-* The JobScrapper (name pending) is a website intended to make the job-hunting process less tedious through the use of machine learning, text summarization, and web scraping. The site will be free to use and with these tools, we will implementing features to streamline the job hunting experience. 
-* Furthermore, the job search will not require the user to create an account to access the jobs available, making the process as simple as possible. The website will fetch the job results from the major employment related search engines available. 
+#### 1.2. Process
+* We will require a user to input information relating to what they wish to search for. They'll need to enter a job title and a location. location will be either zip-code or by city name and state.
 ---
 #### <a name="teamMembers"></a> 2. Team Members
 * Aizaz Ahmad
@@ -76,3 +75,10 @@ DEP: none
 ![Image](https://cdn.discordapp.com/attachments/674412161233322012/677675690136567819/Home_Page_Basic_Wireframe_2.png)
 (https://cdn.discordapp.com/attachments/674412161233322012/677675690136567819/Home_Page_Basic_Wireframe_2.png)
 ---
+#### <a name="tl"></a> Tools 
+* github
+* python
+* Django
+* sqlite
+* lucidchart
+* Discord
