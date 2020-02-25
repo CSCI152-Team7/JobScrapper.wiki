@@ -48,12 +48,12 @@ DEP: FR1
 **ID: FR4**  
 TITLE: Experience filter  
 DESC: User will be able to filter search result according to experience requirements.  
-DEP: Having internet connection to access the website.
+DEP: FR1.
 
 **ID: FR5**  
-TITLE: Salary filter 
+TITLE: Salary filter  
 DESC: User will be able to filter search result according to salary range.  
-DEP: FR1
+DEP: FR1  
  
 **ID: FR6**  
 TITLE: Distance filter.  
@@ -63,12 +63,10 @@ DEP: FR1
 
 #### 3.2 Nonfunctional requirements
 
-**ID: NFR1**  
-TITLE: Security of the communication between the user and server.  
-SCALE: The website would give access to any user.  Maybe log-in of the user in the future.  
-METER: Attempts to get user-name and password through obtained messages on 1000 log-in session
-during testing.  
-MUST: The user would have secure access to the website.  
+**ID: NFR1**   
+TITLE: Security  
+DESC: Website will not transmit any client information.   
+DEP: none    
 
 **ID: NFR2**  
 TITLE: JobScrapper extendibility  
@@ -78,10 +76,9 @@ RAT: In order for future functions to be implemented easily to the application.
 DEP: none  
 
 **ID: NFR3**  
-TITLE: JobScrapper efficiency  
-DESC: Website will load/transition between actions in less than 1 second.   
-RAT: In order for future functions to be implemented easily to the application.  
-DEP: none  
+TITLE: JobScrapper efficiency   
+DESC: Website will load/transition between actions in less than 1 second.  
+DEP: none   
 
 ---
 #### <a name="wf"></a> WireFrame
