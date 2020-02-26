@@ -2,7 +2,7 @@
 ---
 * implement web-scraping across multiple sites  
 * create filters  
-* auto-generate csv file for database  
+* auto-generate csv or json file for database  
 
 #Text_summarizer
 ---
