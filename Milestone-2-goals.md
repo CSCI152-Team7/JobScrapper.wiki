@@ -1,7 +1,7 @@
 #Web_scrapper
 ---
 * implement web-scraping across multiple sites  
-* create filters  
+* create site tag filters   
 * auto-generate csv or json file for database  
 
 #Text_summarizer
