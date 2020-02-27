@@ -10,7 +10,7 @@ Welcome to the JobScrapper wiki!
 #### <a name="intro"></a> 1. Introduction
 
 #### 1.1. Purpose 
-* The idea behind JobScrapper(name pending) web app is to streamline the job hunting experience. Currently there are many sites dedicated to finding jobs.However, these sites only post information they receive from potential employers. There is no standardized format for employers follow, and that often times leads to job posting with unclear and unnecessary information. Through the use of machine learning, text summarization, and web scraping, our web app will make the job-hunting process less tedious by creating a standardized format with information relevant to a potential job-hunters.
+* The idea behind JobScrapper(name pending) web app is to streamline the job hunting experience. Currently, there are many sites dedicated to finding jobs. However, these sites only post information they receive from potential employers. There is no standardized format for employers to follow, and that oftentimes leads to job posting with unclear and unnecessary information. Through the use of machine learning, text summarization, and web scraping, our web app will make the job-hunting process less tedious by creating a standardized format with information relevant to a potential job-hunters.  
 
 #### 1.2. Process
 * We will require a user to input information relating to what they wish to search for. They'll need to enter a job title and a location. location will be either zip-code or by city name and state. With this data, well search through our database of job applications and display through the web app matching titles and locations.
