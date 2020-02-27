@@ -33,7 +33,7 @@ Welcome to the JobScrapper wiki!
 **ID: FR1**  
 TITLE: Access website through web browser  
 DESC: User should be able to open web application on any web browser by using entering the name of the website into the url  
-DEP: Having internet connection to access the website.
+DEP: internet connection to access the website.
 
 **ID: FR2**  
 TITLE: Search  
@@ -42,43 +42,43 @@ DEP: FR1
  
 **ID: FR3**  
 TITLE: Enter location.  
-DESC: User will be able to specify a location to search by entering either a zip-code or city,state into location box.  
+DESC: User will be able to specify a location to search by entering either a zip-code or city.  
 DEP: FR1  
 
 **ID: FR4**  
-TITLE: Experience filter  
-DESC: User will be able to filter search result according to experience requirements.  
+TITLE: Experience level filter  
+DESC: User will be able to filter search results according to experience level requirements.  
 DEP: FR1.
 
 **ID: FR5**  
-TITLE: Salary filter  
-DESC: User will be able to filter search result according to salary range.  
+TITLE: Salary range filter  
+DESC: User will be able to filter search results according to salary range.  
 DEP: FR1  
  
 **ID: FR6**  
 TITLE: Distance filter.  
-DESC: User will be able to filter search result according to distance from initial locaiton.  
+DESC: User will be able to filter search results to search within a specified distance.  
 DEP: FR1  
 
 
 #### 3.2 Nonfunctional requirements
 
-**ID: NFR1**   
+**ID: NFR1**  
+TITLE: Efficiency   
+DESC: Website will load/transition between actions in less than 1 second.  
+DEP: none   
+
+**ID: NFR2**   
 TITLE: Security  
 DESC: Website will not transmit any client information.   
 DEP: none    
 
-**ID: NFR2**  
-TITLE: JobScrapper extendibility  
-DESC: The JobScrapper website is easy to extend. The code should be written in a way that it favors
-implementation of new functions.  
+**ID: NFR3**  
+TITLE: Extendibility  
+DESC: The JobScrapper website is made with Django. Django developers can easily customize, scale, and extend the web framework by making changes to its decoupled components.   
 RAT: In order for future functions to be implemented easily to the application.  
 DEP: none  
 
-**ID: NFR3**  
-TITLE: JobScrapper efficiency   
-DESC: Website will load/transition between actions in less than 1 second.  
-DEP: none   
 
 ---
 #### <a name="wf"></a> WireFrame
