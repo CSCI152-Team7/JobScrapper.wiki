@@ -7,8 +7,8 @@
 #Text_summarizer
 ---
 * implement text-summarizer
-* finalize extraction or abstraction 
-* implement weights to word vertices
+* choose extraction and/or abstraction method  
+
 
 #web_app
 ---
