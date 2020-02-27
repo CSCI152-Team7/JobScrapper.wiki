@@ -14,4 +14,4 @@
 ---
 * implement launchable site
 * implement database
-*  
+* begin initial website design
