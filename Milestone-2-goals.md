@@ -12,6 +12,6 @@
 
 #web_app
 ---
-* implement site
+* implement launchable site
 * implement database
-* 
+*  
