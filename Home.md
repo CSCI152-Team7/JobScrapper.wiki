@@ -5,6 +5,8 @@ Welcome to the JobScrapper wiki!
 ### [Team Members](#teamMembers)
 ### [Specific Requirements](#sReq)
 ### [Wireframe](#wf)
+### [Usecase Diagram](#uc)
+### [Class Diagram](#cd)
 ### [Tools](#tl)
 ---
 #### <a name="intro"></a> 1. Introduction
@@ -81,9 +83,17 @@ DEP: none
 
 
 ---
-#### <a name="wf"></a> WireFrame
+#### <a name="wf"></a> WireFrame Diagram
 ![Image](https://cdn.discordapp.com/attachments/674412161233322012/677675690136567819/Home_Page_Basic_Wireframe_2.png)
 (https://cdn.discordapp.com/attachments/674412161233322012/677675690136567819/Home_Page_Basic_Wireframe_2.png)
+---
+#### <a name="uc"></a> Usecase Diagram
+![Image](https://cdn.discordapp.com/attachments/674412161233322012/704816637853040760/jobScrapper.png)
+(https://cdn.discordapp.com/attachments/674412161233322012/704816637853040760/jobScrapper.png)
+---
+#### <a name="cd"></a> Class Diagram
+![Image](https://cdn.discordapp.com/attachments/674412161233322012/704816658039963709/Class_diagram_jobScrapper_1.png)
+(https://cdn.discordapp.com/attachments/674412161233322012/704816658039963709/Class_diagram_jobScrapper_1.png)
 ---
 #### <a name="tl"></a> Tools 
 * github
