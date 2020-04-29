@@ -7,6 +7,7 @@ Welcome to the JobScrapper wiki!
 ### [Wireframe](#wf)
 ### [Usecase Diagram](#uc)
 ### [Class Diagram](#cd)
+### [ERDiagram](#er)
 ### [Tools](#tl)
 ---
 #### <a name="intro"></a> 1. Introduction
@@ -95,6 +96,10 @@ DEP: none
 ![Image](https://cdn.discordapp.com/attachments/674412161233322012/704816658039963709/Class_diagram_jobScrapper_1.png)
 (https://cdn.discordapp.com/attachments/674412161233322012/704816658039963709/Class_diagram_jobScrapper_1.png)
 ---
+#### <a name="er"></a> ER Diagram
+![Image](https://cdn.discordapp.com/attachments/674412161233322012/705159720369127524/jobScraper_ER_Diagram.png)
+(https://cdn.discordapp.com/attachments/674412161233322012/705159720369127524/jobScraper_ER_Diagram.png)
+---
 #### <a name="tl"></a> Tools 
 * github
 * python
@@ -102,3 +107,5 @@ DEP: none
 * sqlite
 * lucidchart
 * Discord
+* Stackoverflow
+* Youtube
