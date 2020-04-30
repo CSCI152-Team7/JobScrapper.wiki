@@ -71,12 +71,17 @@ TITLE: Efficiency
 DESC: Website will load/transition between actions in less than 1 second.  
 DEP: none   
 
-**ID: NFR2**   
+**ID: NFR2**  
+TITLE: Performance
+DESC: Can handle 1000 users at the same time without crashing.  
+DEP: none   
+
+**ID: NFR3**   
 TITLE: Security  
 DESC: Website will not transmit any client information.   
 DEP: none    
 
-**ID: NFR3**  
+**ID: NFR4**  
 TITLE: Extendibility  
 DESC: The JobScrapper website is made with Django. Django developers can easily customize, scale, and extend the web framework by making changes to its decoupled components.   
 RAT: In order for future functions to be implemented easily to the application.  
