@@ -97,8 +97,8 @@ DEP: none
 (https://cdn.discordapp.com/attachments/674412161233322012/704816637853040760/jobScrapper.png)
 ---
 #### <a name="cd"></a> Class Diagram
-![Image](https://cdn.discordapp.com/attachments/674412161233322012/704816658039963709/Class_diagram_jobScrapper_1.png)
-(https://cdn.discordapp.com/attachments/674412161233322012/704816658039963709/Class_diagram_jobScrapper_1.png)
+![Image](https://cdn.discordapp.com/attachments/674412161233322012/705500608798654484/Class_diagram_with_UML_notation.png)
+(https://cdn.discordapp.com/attachments/674412161233322012/705500608798654484/Class_diagram_with_UML_notation.png)
 ---
 #### <a name="er"></a> ER Diagram
 ![Image](https://cdn.discordapp.com/attachments/674412161233322012/705159720369127524/jobScraper_ER_Diagram.png)
